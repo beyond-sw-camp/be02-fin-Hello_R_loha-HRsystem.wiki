@@ -6,7 +6,7 @@
 
 
 🖥️ 백엔드 단위 테스트 결과
-[URL]()
+[URL](https://github.com/beyond-sw-camp/be02-fin-Hello_R_loha-HRsystem/wiki/2.-%EB%B0%B1%EC%97%94%EB%93%9C-%EB%8B%A8%EC%9C%84-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EA%B2%B0%EA%B3%BC)
 
 
 🖥️ 통합 테스트 결과
