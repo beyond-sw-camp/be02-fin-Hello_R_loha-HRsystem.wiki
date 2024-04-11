@@ -10,5 +10,5 @@
 
 
 🖥️ 통합 테스트 결과
-[URL]()
+[URL](https://github.com/beyond-sw-camp/be02-fin-Hello_R_loha-HRsystem/wiki/3.-%ED%86%B5%ED%95%A9-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EA%B2%B0%EA%B3%BC)
 
