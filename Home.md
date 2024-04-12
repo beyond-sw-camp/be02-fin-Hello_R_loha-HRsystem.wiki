@@ -1,3 +1,5 @@
+HR_System
+
 📌 프로젝트 소개
 
 > <span style="color:white">많은 스타트업 회사가 인사 시스템의 도입 이후 <strong>"회사 실적 증가 및 직원 만족도 증가"</strong>로 긍정적인 영향을 끼친 만큼  <strong>"인사시스템의 중요도"</strong>가 높아지고 있다. <br>
