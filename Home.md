@@ -1,4 +1,4 @@
-## HR_System <br> <br>
+## HR_System <br>
 
 📌 프로젝트 소개
 
