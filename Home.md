@@ -2,7 +2,7 @@
 
 > <span style="color:white">많은 스타트업 회사가 인사 시스템의 도입 이후 <strong>"회사 실적 증가 및 직원 만족도 증가"</strong>로 긍정적인 영향을 끼친 만큼  <strong>"인사시스템의 중요도"</strong>가 높아지고 있다. <br>
 따라서 <strong>기업내 직원관리, 급여관리, 결재시스템을 자동화</strong>하여 인사 관리 프로세스를 향상시키고 효율화함으로써  <strong>기존의 인사 시스템의 문제점들을</strong> 충족시키는  <strong>"<span style="color:Orange">자동화 인사 시스템"</span> 제공을 목표로 한다.</strong></span>
- <span style="color:white">이를통해 <strong>직원들의 업무 효율성을 <br> 증대시키고,</strong> 조직 내의 인적 자원을 효과적으로 관리하여 기업의 성과를 <br> 향상 시키는 것을 <strong>목표로</strong> 한다.</span>
+ <span style="color:white">이를통해 <strong>직원들의 업무 효율성을 <br> 증대시키고,</strong> 조직 내의 인적 자원을 효과적으로 관리하여 기업의 성과를 향상 시키는 것을 <strong>목표로</strong> 한다.</span>
 
 <br>
 
