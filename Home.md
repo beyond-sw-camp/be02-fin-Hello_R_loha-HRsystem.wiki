@@ -9,7 +9,7 @@
 <br>
 
 🖥️ 테스트 결과
-https://github.com/beyond-sw-camp/be02-fin-Hello_R_loha-HRsystem/wiki/1.-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EA%B2%B0%EA%B3%BC
+[보러가기](https://github.com/beyond-sw-camp/be02-fin-Hello_R_loha-HRsystem/wiki/1.-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EA%B2%B0%EA%B3%BC)
 
 
 🖥️ 기능 소개
