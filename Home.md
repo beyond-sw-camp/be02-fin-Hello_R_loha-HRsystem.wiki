@@ -14,7 +14,7 @@
 
 
 🖥️ 기능 소개
-[보러가기](주소)
+[보러가기](https://github.com/beyond-sw-camp/be02-fin-Hello_R_loha-HRsystem/wiki/2.-%EA%B8%B0%EB%8A%A5-%EC%86%8C%EA%B0%9C)
 
 
 🖥️ 어쩌구
