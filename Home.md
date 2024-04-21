@@ -8,10 +8,17 @@
 
 <br>
 
-🖥️ 테스트 결과
-[보러가기](https://github.com/beyond-sw-camp/be02-fin-Hello_R_loha-HRsystem/wiki/1.-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EA%B2%B0%EA%B3%BC)
+🖥️ 1. BackEnd
+[보러가기](https://github.com/beyond-sw-camp/be02-fin-Hello_R_loha-HRsystem/wiki/1.-Backend)
+
+🖥️ 2. FrontEnd
+[보러가기](https://github.com/beyond-sw-camp/be02-fin-Hello_R_loha-HRsystem/wiki/2.-FrontEnd)
+
+🖥️ 3. CI/CD
+[보러가기](https://github.com/beyond-sw-camp/be02-fin-Hello_R_loha-HRsystem/wiki/3.-CI-CD)
+
+🖥️ 4. 테스트 결과
+[보러가기](https://github.com/beyond-sw-camp/be02-fin-Hello_R_loha-HRsystem/wiki/4.-테스트-결과)
 
 
-🖥️ 기능 소개
-[보러가기](https://github.com/beyond-sw-camp/be02-fin-Hello_R_loha-HRsystem/wiki/2.-%EA%B8%B0%EB%8A%A5-%EC%86%8C%EA%B0%9C)
 
